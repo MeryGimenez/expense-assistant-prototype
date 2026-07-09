@@ -1,0 +1,9 @@
+{
+  "name": "asistente-gastos-ia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Asistente de gastos con visión artificial (TIF - Diplomatura en IA, UTN BA)",
+  "engines": {
+    "node": ">=18"
+  }
+}
